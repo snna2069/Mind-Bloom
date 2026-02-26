@@ -1,27 +1,31 @@
 {
-  "compilerOptions": {
-    "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
-    "allowJs": true,
-    "skipLibCheck": true,
-    "strict": true,
-    "noEmit": true,
-    "esModuleInterop": true,
-    "module": "esnext",
-    "moduleResolution": "bundler",
-    "resolveJsonModule": true,
-    "isolatedModules": true,
-    "jsx": "preserve",
-    "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
-    "paths": {
-      "@/*": ["./*"]
-    }
-  },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules"]
+	"include": [
+		"src",
+		"prisma",
+		"scripts",
+		"databases",
+		"bin",
+		"src/collect.ts",
+		"src/analyze.ts"
+	],
+	"exclude": ["src/**/*.test.ts", "src/testSupport/**/*", "node_modules"],
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "commonjs",
+		"lib": ["ESNext", "DOM", "DOM.Iterable", "ES2020"],
+		"allowJs": false,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"strict": true,
+		"forceConsistentCasingInFileNames": true,
+		"moduleResolution": "Node",
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+		"noImplicitAny": true,
+		"outDir": "./build",
+
+		"types": ["node", "express", "bcrypt", "cors", "jsonwebtoken", "pg"],
+		"typeRoots": ["./node_modules/@types"]
+	}
 }
