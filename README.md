@@ -67,8 +67,6 @@ Mind-Bloom is a mindfulness journaling application that combines personal reflec
 ### Extended Requirements (A Level) 
 - *Acceptance tests*
    - simulate user behavior
-   - ([view code](https://github.com/coloradocollective/s25-team-4-capstone/blob/production-monitoring-instrumenting/src/routes/tests/authRoutes.test.ts))
-   - ([view code](https://github.com/coloradocollective/s25-team-4-capstone/blob/production-monitoring-instrumenting/src/routes/tests/journalRoutes.test.ts))
 - *Event collaboration messaging*
    - The login/auth routes emit responses on journal/affirmation activities; real-time updates not used, but collaboration is managed via state
 - *Continuous delivery*
@@ -111,7 +109,7 @@ Our project implements an extensive testing strategy using Vitest across multipl
 1. Clone the repository
 
 ```bash
-git clone https://github.com/coloradocollective/s25-team-4-capstone.git
+git clone https://github.com/snna2069/Mind-Bloom.git
 cd Mind-Bloom-Server
 ```
 
